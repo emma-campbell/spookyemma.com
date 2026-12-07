@@ -58,7 +58,7 @@
 		"@types/node": "^26.6.6",
 		"exif-reader": "^2.0.3",
 		"lint-staged": "^17.6.2",
-		"mdsvex": "^0.12.8",
+		"mdsvex": "^1.0.1",
 		"sharp": "^0.35.5",
 		"shiki": "^4.6.0",
 		"simple-git-hooks": "^2.14.0",
